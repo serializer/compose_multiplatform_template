@@ -1,0 +1,10 @@
+package dev.serializer.template.cmp.data.remote.model
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class ApiResponse<T>(
+    val data: T?,
+    val message: String? = null,
+    val success: Boolean = true
+)
